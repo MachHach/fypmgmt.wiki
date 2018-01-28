@@ -15,6 +15,7 @@
 * nginx
 * Laravel
 * React
+* React Native
 * PostgreSQL
 * Redis
 
