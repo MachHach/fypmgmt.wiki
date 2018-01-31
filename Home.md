@@ -15,7 +15,6 @@
 * nginx
 * Laravel
 * React
-* React Native
 * PostgreSQL
 * Redis
 
@@ -23,12 +22,9 @@
 
 * Travis
 * Vagrant
-* Chef
 
-## Architecture
+## Future
 
-* REST
-* Microservices (process per service)
-* Polyglot persistence (database per service)
-* Inter-process communication (reactive messaging)
-* Independent deployment (workflow per service)
+* Mobile: React Native
+* Provision: Chef
+* Microservices architecture
