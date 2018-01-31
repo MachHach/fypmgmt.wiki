@@ -27,4 +27,4 @@
 
 * Mobile: React Native
 * Provision: Chef
-* Microservices architecture
+* Microservices: Lumen
