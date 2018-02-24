@@ -12,16 +12,12 @@
 
 ## Stack
 
-* nginx
-* Laravel
 * React
-* PostgreSQL
 * Redis
 
 ## DevOps
 
 * Travis
-* Vagrant
 
 ## Future
 
